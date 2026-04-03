@@ -3,4 +3,9 @@ name = "onnx_docker_compatibility"
 version = "0.1.0"
 edition = "2024"
 
+[features]
+gpu = ["ort/cuda"]
+
 [dependencies]
+ndarray = "0.16.1"
+ort = { version = "=2.0.0-rc.10", features = ["download-binaries"] }
